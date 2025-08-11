@@ -1,0 +1,186 @@
+[{
+    "sku": "M202",
+    "title": "Billy Jean",
+    "artist": "Michael Jackson",
+    "genre": "Rock",
+    "release_year": 1980,
+    "format": "Vinilo",
+    "price": 120000,
+    "stock": 12,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+    "name": "Sebastian Records",
+    "country": "Estados Unidos"
+    }
+},
+
+{
+    "sku": "M034",
+    "title": "Tralalero Tralala",
+    "artist": "Juan Diego Peneses",
+    "genre": "Jazz",
+    "release_year": 1980,
+    "format": "Vinilo",
+    "price": 120000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+     "name": "Sebastian Records",
+     "country": "Estados Unidos"
+    }
+},
+
+{
+    "sku": "M018",
+    "title": "Tung Tung Sahur",
+    "artist": "Kevin Amorocho",
+    "genre": "Moderno",
+    "release_year": 2025,
+    "format": "Vinilo",
+    "price": 120000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+     "name": "Sebastian Records",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M059",
+    "title": "Amorfoda",
+    "artist": "Bad Bunny",
+    "genre": "Trap",
+    "release_year": 2018,
+    "format": "Vinilo",
+    "price": 120000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial", "oferta"],
+    "label": {
+     "name": "Sebastian Records",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M012",
+    "title": "Amorfoda",
+    "artist": "Bad Bunny",
+    "genre": "Trap",
+    "release_year": 2018,
+    "format": "Vinilo",
+    "price": 120000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial", "nuevo", "popular"],
+    "label": {
+     "name": "Sebastian Records",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M025",
+    "title": "Cinderella",
+    "artist": "Romeo Santos",
+    "genre": "Bachata",
+    "release_year": 2025,
+    "format": "Vinilo",
+    "price": 120000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial", "descuento", "outlet"],
+    "label": {
+     "name": "Sebastian Records",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M120",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "genre": "Rock",
+    "release_year": 1960,
+    "format": "Vinilo",
+    "price": 80000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+     "name": "Sebastian Records",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M652",
+    "title": "Kenworth Plateada",
+    "artist": "Mikel Gomez",
+    "genre": "Corrido",
+    "release_year": 2005,
+    "format": "Vinilo",
+    "price": 80000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+     "name": "Discografica Sebas",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M214",
+    "title": "El Cachon",
+    "artist": "Mikel Gomez",
+    "genre": "Corrido",
+    "release_year": 2025,
+    "format": "Vinilo",
+    "price": 80000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+     "name": "Discografica Sebas",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M043",
+    "title": "Bohemio",
+    "artist": "Juan Tovar",
+    "genre": "Corrido",
+    "release_year": 2025,
+    "format": "Vinilo",
+    "price": 80000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+     "name": "Discografica Sebas",
+     "country": "Colombia"
+    }
+},
+
+{
+    "sku": "M022",
+    "title": "Toma Trago",
+    "artist": "Daniel Vinasco",
+    "genre": "Corrido",
+    "release_year": 2025,
+    "format": "Vinilo",
+    "price": 80000,
+    "stock": 15,
+    "rating": 5.0,
+    "tags": ["clasico", "coleccionable", "edicion especial"],
+    "label": {
+     "name": "Discografica Sebas",
+     "country": "Colombia"
+    }
+}]
