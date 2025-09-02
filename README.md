@@ -1,26 +1,26 @@
 # 📀 Music Store - MongoDB Project
 
-Este proyecto simula la base de datos de una tienda de música especializada en **discos de vinilo y CDs**, pensada tanto para coleccionistas como para amantes de la música en general.  
-El catálogo incluye álbumes de **rock, jazz, trap, bachata, corridos y música moderna**, con información detallada de cada producto.
+This project simulates the database of a **music store** specialized in **vinyl records and CDs**, designed for both collectors and music enthusiasts.  
+The catalog includes albums from **rock, jazz, trap, bachata, corridos, and modern music**, with detailed information for each product.
 
-## 📂 Estructura del proyecto
+## 📂 Project Structure
 
-- **`data_music.json`** → Contiene los datos iniciales del inventario en formato JSON.  
-- **`comandos.js`** → Script con las instrucciones MongoDB para:
-  - Crear la colección `Albums`.
-  - Insertar múltiples documentos.
-  - Realizar actualizaciones (campos, etiquetas, precios, stock, etc.).
-  - Consultas con filtros (por género, precio, rating, stock).
-  - Eliminación de documentos.
+- **`data_music.json`** → Contains the initial inventory data in JSON format.  
+- **`comandos.js`** → Script with MongoDB commands for:
+  - Creating the `Albums` collection.
+  - Inserting multiple documents.
+  - Updating fields (tags, prices, stock, etc.).
+  - Running queries with filters (by genre, price, rating, stock).
+  - Deleting documents.
 
-## 🛠️ Requisitos
+## 🛠️ Requirements
 
-- Tener **MongoDB** instalado en tu equipo.  
-- Tener acceso a la **shell de MongoDB** (`mongosh`).  
+- **MongoDB** installed on your system.  
+- Access to the **MongoDB shell** (`mongosh`).  
 
-## 🚀 Instrucciones de uso
+## 🚀 How to Use
 
-1. Clonar o descargar este repositorio.  
-2. Importar los datos iniciales:
+1. Clone or download this repository.  
+2. Import the initial dataset:
    ```bash
    mongoimport --db music_store --collection Albums --file data_music.json --jsonArray
