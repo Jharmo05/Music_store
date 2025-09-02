@@ -1,10 +1,26 @@
-# Music Store
+# 📀 Music Store - MongoDB Project
 
-La tienda music_store es un negocio especializado en la venta de discos de viniloy CDS que atrae tanto a coleccionistas como a amantes de la música en general. Su catálogo abarca desde álbumes clásicos de rock, jazz y blues, hasta ediciones limitadas de música contemporánea.
+Este proyecto simula la base de datos de una tienda de música especializada en **discos de vinilo y CDs**, pensada tanto para coleccionistas como para amantes de la música en general.  
+El catálogo incluye álbumes de **rock, jazz, trap, bachata, corridos y música moderna**, con información detallada de cada producto.
 
-Cada producto tiene información clave como el artista, género musical, año de lanzamiento, formato (vinilo o CD), precio, stock disponible, calificacion promedio de los clientes, etiquetas de clasificación (como clàsico, ediciòn especial, coleccionable), y datos del sello discogràfico que lo publica.
+## 📂 Estructura del proyecto
 
-La tienda quiere migrar su inventario a una base de datos MOngoDB para aprovechar la flexibilidad de los documentos y permitir actualizaciones rápidas. Para iniciar este proceso, el equipo de desarrollo ha definido un modelo de documento y necesita que se creen varios registros siguiendo este formato, así como consultas y actualizaciones que permitan probar la funcionalidad del sistema.
+- **`data_music.json`** → Contiene los datos iniciales del inventario en formato JSON.  
+- **`comandos.js`** → Script con las instrucciones MongoDB para:
+  - Crear la colección `Albums`.
+  - Insertar múltiples documentos.
+  - Realizar actualizaciones (campos, etiquetas, precios, stock, etc.).
+  - Consultas con filtros (por género, precio, rating, stock).
+  - Eliminación de documentos.
 
-### Nota:
- Asegúrate de tener MongoDB instalado y los archivos 'data_students_mongodb_1.json' y 'script_acme_school.js', en la misma carpeta antes de empezar.
+## 🛠️ Requisitos
+
+- Tener **MongoDB** instalado en tu equipo.  
+- Tener acceso a la **shell de MongoDB** (`mongosh`).  
+
+## 🚀 Instrucciones de uso
+
+1. Clonar o descargar este repositorio.  
+2. Importar los datos iniciales:
+   ```bash
+   mongoimport --db music_store --collection Albums --file data_music.json --jsonArray
